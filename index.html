@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CivicLeaf — Canadian Citizenship Test Prep (100% Offline iOS & Android)</title>
+  <meta name="description" content="Pass the Canadian Citizenship Test on the first try. 100% offline Discover Canada practice quizzes, live-updated Canadian officials, and honest one-time pricing—no ads, no subscription trap." />
+  <!-- Replace YOUR_APP_ID once created in App Store Connect -->
+  <meta name="apple-itunes-app" content="app-id=YOUR_APP_ID" />
+  <style>
+    :root {
+      --red: #D80621;
+      --red-dark: #A30519;
+      --red-soft: #FFF0F2;
+      --green: #1E9E5A;
+      --green-soft: #EAF8F0;
+      --bg: #FAFAFC;
+      --card: #FFFFFF;
+      --text: #18181B;
+      --sub: #52525B;
+      --border: #E4E4E7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+    a { color: var(--red); text-decoration: none; }
+    .container { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+
+    nav { background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10; }
+    .nav-inner { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+    .brand { font-size: 20px; font-weight: 800; color: var(--text); display: flex; align-items: center; gap: 8px; }
+    .nav-links { display: flex; gap: 20px; font-size: 14px; font-weight: 600; }
+    .nav-links a { color: var(--sub); }
+    .nav-links a:hover { color: var(--red); }
+
+    .hero { padding: 72px 0 56px; text-align: center; }
+    .pill { display: inline-block; background: var(--green-soft); color: var(--green); font-weight: 700; font-size: 12px; padding: 6px 14px; border-radius: 999px; margin-bottom: 18px; letter-spacing: 0.3px; }
+    .hero h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 900; letter-spacing: -1px; line-height: 1.1; margin-bottom: 18px; }
+    .hero h1 span { color: var(--red); }
+    .hero p { max-width: 640px; margin: 0 auto 28px; font-size: 18px; color: var(--sub); }
+    .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+    .btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 26px; border-radius: 14px; font-weight: 700; font-size: 15px; transition: transform 0.12s ease; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--red); color: #FFF; }
+    .btn-dark { background: #18181B; color: #FFF; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; padding: 24px 0 56px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 24px; }
+    .card-icon { font-size: 28px; margin-bottom: 10px; }
+    .card h3 { font-size: 17px; font-weight: 800; margin-bottom: 6px; }
+    .card p { font-size: 14.5px; color: var(--sub); }
+
+    .pricing-banner { background: linear-gradient(135deg, var(--red) 0%, var(--red-dark) 100%); color: #FFF; border-radius: 24px; padding: 40px 28px; text-align: center; margin-bottom: 56px; }
+    .pricing-banner h2 { font-size: 28px; font-weight: 900; margin-bottom: 10px; }
+    .pricing-banner p { max-width: 580px; margin: 0 auto 20px; opacity: 0.92; font-size: 16px; }
+    .price-tag { display: inline-block; background: rgba(255,255,255,0.18); padding: 10px 20px; border-radius: 12px; font-weight: 800; font-size: 18px; }
+
+    .faq { padding-bottom: 64px; }
+    .faq h2 { font-size: 24px; font-weight: 800; margin-bottom: 18px; text-align: center; }
+    .faq-item { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; margin-bottom: 12px; }
+    .faq-item h4 { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+    .faq-item p { font-size: 14px; color: var(--sub); }
+
+    footer { border-top: 1px solid var(--border); padding: 32px 0 48px; font-size: 13px; color: var(--sub); }
+    .footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 16px; }
+    .disclaimer { font-size: 12px; color: #71717A; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">🍁 CivicLeaf</a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#faq">FAQ</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <div class="pill">✓ 100% OFFLINE • NO ADS • NO SUBSCRIPTION TRAP</div>
+      <h1>Pass Your <span>Canadian Citizenship Test</span> on the First Try</h1>
+      <p>Fast, distraction-free <em>Discover Canada</em> practice quizzes, timed 20-question mock exams, commute-ready offline audio, and live-verified Canadian officials for all 13 provinces & territories.</p>
+      <div class="cta-row">
+        <a class="btn btn-dark" href="#download-ios"> Download for iPhone</a>
+        <a class="btn btn-primary" href="#download-android">▶ Download for Android</a>
+      </div>
+    </section>
+
+    <section id="features" class="grid">
+      <div class="card">
+        <div class="card-icon">🚇</div>
+        <h3>100% Offline Commute Ready</h3>
+        <p>Study smoothly on the TTC, SkyTrain, or STM Metro with zero internet required and zero forced account login.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🏛️</div>
+        <h3>Always Up-to-Date Officials</h3>
+        <p>Automatically verified Prime Minister, Governor General, and your province's Premier & Capital—no stale election answers.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">⏱️</div>
+        <h3>Real IRCC Exam Simulator</h3>
+        <p>Timed 20-question, 30-minute mock exams with the official 75% (15/20) passing score and clear Discover Canada explanations.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🎯</div>
+        <h3>Smart Weak-Spot Review</h3>
+        <p>Every question you miss is automatically queued into your personal review deck until you master it.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🎧</div>
+        <h3>Offline Audio Summaries</h3>
+        <p>Listen to bite-sized chapter summaries hands-free while walking, driving, or commuting—no mobile data needed.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔒</div>
+        <h3>Private Local-First Data</h3>
+        <p>Your study progress stays privately on your device by default, with optional cloud backup only if you choose it.</p>
+      </div>
+    </section>
+
+    <section class="pricing-banner">
+      <h2>Pay Once. Pass Forever.</h2>
+      <p>You only take the Canadian Citizenship Test once—you shouldn't get trapped in an auto-renewing weekly subscription. Start with 2 full mock exams &amp; Chapters 1–2 completely free.</p>
+      <div class="price-tag">$11.99 CAD One-Time Pass Unlock • Zero Auto-Renewal</div>
+    </section>
+
+    <section id="faq" class="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h4>Does CivicLeaf work without Wi-Fi or mobile data?</h4>
+        <p>Yes! All Discover Canada chapter summaries, offline audio narration, and practice questions are stored locally on your phone so you can study anywhere underground or offline.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Is this a recurring subscription?</h4>
+        <p>No. Our Pass Unlock is a single one-time purchase ($11.99 CAD). It never auto-renews, and there are zero intrusive video ads.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Does it cover my province or territory?</h4>
+        <p>Yes—all 10 provinces and 3 territories (ON, BC, AB, QC, MB, SK, NS, NB, NL, PE, YT, NT, NU) are included.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Need support or found an issue?</h4>
+        <p>Email us anytime at <a href="mailto:support@civicleaf.app">support@civicleaf.app</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-row">
+        <div><strong>🍁 CivicLeaf</strong> — Independent Canadian Citizenship Study App</div>
+        <div class="nav-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="mailto:support@civicleaf.app">Support</a>
+        </div>
+      </div>
+      <p class="disclaimer">
+        Disclaimer: CivicLeaf is an independent educational study aid based on the publicly available <em>Discover Canada: The Rights and Responsibilities of Citizenship</em> guide. CivicLeaf is not affiliated with, endorsed by, or representative of the Government of Canada or Immigration, Refugees and Citizenship Canada (IRCC).
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
