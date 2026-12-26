@@ -3,48 +3,116 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms of Service — CivicLeaf</title>
+  <title>Terms of Service — CivicLeaf: Citizenship 2027</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; }
     body { background: #FAFAFC; color: #18181B; line-height: 1.65; padding: 32px 20px 64px; }
     .wrap { max-width: 760px; margin: 0 auto; background: #FFF; border: 1px solid #E4E4E7; border-radius: 18px; padding: 36px 28px; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; font-size: 14px; font-weight: 600; }
     a { color: #D80621; text-decoration: none; }
+    .lang-switch { display: inline-flex; background: #F4F4F5; border: 1px solid #E4E4E7; border-radius: 999px; padding: 2px; }
+    .lang-btn { border: none; background: transparent; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: #52525B; cursor: pointer; }
+    .lang-btn.active { background: #D80621; color: #FFF; }
     h1 { font-size: 28px; font-weight: 800; margin-bottom: 6px; }
     .meta { font-size: 13px; color: #71717A; margin-bottom: 24px; }
     h2 { font-size: 18px; font-weight: 700; margin: 24px 0 8px; }
     p, li { font-size: 15px; color: #3F3F46; margin-bottom: 10px; }
     ul { padding-left: 20px; margin-bottom: 12px; }
+    [data-lang] { display: none; }
+    html[data-active-lang="en"] [data-lang="en"] { display: block; }
+    html[data-active-lang="fr"] [data-lang="fr"] { display: block; }
+    html[data-active-lang="en"] span[data-lang="en"] { display: inline; }
+    html[data-active-lang="fr"] span[data-lang="fr"] { display: inline; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <p style="margin-bottom:16px;"><a href="index.html">← Back to CivicLeaf</a></p>
-    <h1>Terms of Service</h1>
-    <p class="meta">Effective Date: December 24, 2026 • Applies to CivicLeaf (iOS &amp; Android)</p>
+    <div class="top-bar">
+      <a href="index.html"><span data-lang="en">← Back to CivicLeaf</span><span data-lang="fr">← Retour à CivicLeaf</span></a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" id="btn-fr" onclick="setLang('fr')">FR</button>
+      </div>
+    </div>
 
-    <p>By downloading or using CivicLeaf ("the App"), you agree to these Terms of Service. If you do not agree, please do not use the App.</p>
+    <div data-lang="en">
+      <h1>Terms of Service</h1>
+      <p class="meta">Effective Date: December 24, 2026 • Applies to CivicLeaf: Citizenship 2027 (iOS &amp; Android)</p>
 
-    <h2>1. Independent Educational Aid (No Government Affiliation)</h2>
-    <p>CivicLeaf is an independent study application based on the publicly available <em>Discover Canada: The Rights and Responsibilities of Citizenship</em> guide. CivicLeaf is <strong>not affiliated with, endorsed by, or representative of the Government of Canada or Immigration, Refugees and Citizenship Canada (IRCC)</strong>. While we strive for accuracy and regularly update current officeholders, you should always consult official Government of Canada resources at <a href="https://www.canada.ca" target="_blank" rel="noopener">canada.ca</a> for authoritative immigration and citizenship requirements.</p>
+      <p>By downloading or using CivicLeaf ("the App"), you agree to these Terms of Service. If you do not agree, please do not use the App.</p>
 
-    <h2>2. License to Use</h2>
-    <p>We grant you a personal, non-exclusive, non-transferable, revocable license to use CivicLeaf on Apple iOS or Android devices that you own or control for personal, non-commercial study purposes. You may not copy, resell, redistribute, or reverse-engineer the App or its question bank.</p>
+      <h2>1. Independent Educational Aid (No Government Affiliation)</h2>
+      <p>CivicLeaf is an independent study application based on the publicly available <em>Discover Canada: The Rights and Responsibilities of Citizenship</em> guide. CivicLeaf is <strong>not affiliated with, endorsed by, or representative of the Government of Canada or Immigration, Refugees and Citizenship Canada (IRCC)</strong>. While we strive for accuracy and regularly update current officeholders, you should always consult official Government of Canada resources at <a href="https://www.canada.ca" target="_blank" rel="noopener">canada.ca</a> for authoritative immigration and citizenship requirements.</p>
 
-    <h2>3. Purchases, Restores &amp; Refunds</h2>
-    <ul>
-      <li><strong>One-Time Pass Unlock</strong>: Grants full access to all chapters, mock exams, weak-spot review, and offline audio without auto-renewing charges.</li>
-      <li><strong>Billing &amp; Refunds</strong>: Purchases are billed and managed directly by Apple (App Store) or Google (Google Play). Refund requests must be submitted through Apple or Google according to their store policies.</li>
-      <li><strong>Restore Purchases</strong>: You may restore eligible one-time purchases on your devices using the same Apple ID or Google account via the <em>Restore Purchases</em> button in the App.</li>
-    </ul>
+      <h2>2. License to Use</h2>
+      <p>We grant you a personal, non-exclusive, non-transferable, revocable license to use CivicLeaf on Apple iOS or Android devices that you own or control for personal, non-commercial study purposes. You may not copy, resell, redistribute, or reverse-engineer the App or its question bank.</p>
 
-    <h2>4. No Exam Guarantee &amp; Limitation of Liability</h2>
-    <p>CivicLeaf is provided "as is" without warranties of any kind. Passing the official Canadian Citizenship Test depends on your individual preparation; we do not guarantee any specific exam outcome. To the maximum extent permitted by applicable Canadian law, we are not liable for any indirect, incidental, or consequential damages arising from your use of the App.</p>
+      <h2>3. Purchases, Restores &amp; Refunds</h2>
+      <ul>
+        <li><strong>One-Time Pass Unlock</strong>: Grants full access to all chapters, mock exams, weak-spot review, and offline audio without auto-renewing charges.</li>
+        <li><strong>Billing &amp; Refunds</strong>: Purchases are billed and managed directly by Apple (App Store) or Google (Google Play). Refund requests must be submitted through Apple or Google according to their store policies.</li>
+        <li><strong>Restore Purchases</strong>: You may restore eligible one-time purchases on your devices using the same Apple ID or Google account via the <em>Restore Purchases</em> button in the App.</li>
+      </ul>
 
-    <h2>5. Changes to These Terms</h2>
-    <p>We may update these Terms from time to time. Continued use of the App after updates are posted constitutes acceptance of the revised Terms.</p>
+      <h2>4. No Exam Guarantee &amp; Limitation of Liability</h2>
+      <p>CivicLeaf is provided "as is" without warranties of any kind. Passing the official Canadian Citizenship Test depends on your individual preparation; we do not guarantee any specific exam outcome. To the maximum extent permitted by applicable Canadian law, we are not liable for any indirect, incidental, or consequential damages arising from your use of the App.</p>
 
-    <h2>6. Contact</h2>
-    <p>Questions about these Terms? Contact us at <a href="mailto:support@civicleaf.app">support@civicleaf.app</a>.</p>
+      <h2>5. Changes to These Terms</h2>
+      <p>We may update these Terms from time to time. Continued use of the App after updates are posted constitutes acceptance of the revised Terms.</p>
+
+      <h2>6. Contact</h2>
+      <p>Questions about these Terms? Contact us at <a href="mailto:support@civicleaf.app">support@civicleaf.app</a>.</p>
+    </div>
+
+    <div data-lang="fr">
+      <h1>Conditions d'utilisation</h1>
+      <p class="meta">Date d'entrée en vigueur : 24 décembre 2026 • S'applique à CivicLeaf : Citoyenneté 2027 (iOS et Android)</p>
+
+      <p>En téléchargeant ou en utilisant CivicLeaf (« l'Application »), vous acceptez les présentes Conditions d'utilisation. Si vous n'acceptez pas ces conditions, veuillez ne pas utiliser l'Application.</p>
+
+      <h2>1. Outil éducatif indépendant (aucune affiliation gouvernementale)</h2>
+      <p>CivicLeaf est une application d'étude indépendante basée sur le guide public <em>Découvrir le Canada : Les droits et responsabilités liés à la citoyenneté</em>. CivicLeaf n'est <strong>ni affilié, ni approuvé par le gouvernement du Canada ou Immigration, Réfugiés et Citoyenneté Canada (IRCC)</strong>. Bien que nous nous efforcions d'assurer l'exactitude des renseignements et de mettre à jour les dirigeants actuels, veuillez toujours consulter les ressources officielles du gouvernement du Canada sur <a href="https://www.canada.ca" target="_blank" rel="noopener">canada.ca</a> pour les exigences officielles en matière de citoyenneté.</p>
+
+      <h2>2. Licence d'utilisation</h2>
+      <p>Nous vous accordons une licence personnelle, non exclusive, non transférable et révocable pour utiliser CivicLeaf sur les appareils Apple iOS ou Android que vous possédez ou contrôlez, à des fins d'étude personnelle et non commerciale. Il est interdit de copier, revendre, redistribuer ou procéder à l'ingénierie inverse de l'Application ou de sa banque de questions.</p>
+
+      <h2>3. Achats, restauration et remboursements</h2>
+      <ul>
+        <li><strong>Déblocage unique à vie</strong> : Donne un accès complet à tous les chapitres, examens simulés, révision des points faibles et mode audio hors-ligne sans aucun frais de renouvellement automatique.</li>
+        <li><strong>Facturation et remboursements</strong> : Les achats sont facturés et gérés directement par Apple (App Store) ou Google (Google Play). Toute demande de remboursement doit être soumise à Apple ou Google conformément à leurs politiques respectives.</li>
+        <li><strong>Restaurer les achats</strong> : Vous pouvez restaurer vos achats uniques admissibles sur vos appareils avec le même identifiant Apple ou compte Google via le bouton <em>Restaurer les achats</em> dans l'Application.</li>
+      </ul>
+
+      <h2>4. Absence de garantie d'examen et limitation de responsabilité</h2>
+      <p>CivicLeaf est fourni « tel quel », sans garantie d'aucune sorte. La réussite de l'examen officiel de citoyenneté canadienne dépend de votre préparation personnelle ; nous ne garantissons aucun résultat particulier. Dans toute la mesure permise par les lois canadiennes applicables, nous ne pouvons être tenus responsables des dommages indirects, accessoires ou consécutifs découlant de l'utilisation de l'Application.</p>
+
+      <h2>5. Modifications des conditions</h2>
+      <p>Nous pouvons mettre à jour ces conditions de temps à autre. L'utilisation continue de l'Application après la publication des modifications vaut acceptation des conditions révisées.</p>
+
+      <h2>6. Contact</h2>
+      <p>Des questions au sujet de ces conditions ? Écrivez-nous à <a href="mailto:support@civicleaf.app">support@civicleaf.app</a>.</p>
+    </div>
   </div>
+
+  <script>
+    function setLang(lang) {
+      const safe = lang === 'fr' ? 'fr' : 'en';
+      document.documentElement.setAttribute('data-active-lang', safe);
+      document.documentElement.lang = safe === 'fr' ? 'fr-CA' : 'en-CA';
+      document.title = safe === 'fr'
+        ? "Conditions d'utilisation — CivicLeaf : Citoyenneté 2027"
+        : 'Terms of Service — CivicLeaf: Citizenship 2027';
+      document.getElementById('btn-en').classList.toggle('active', safe === 'en');
+      document.getElementById('btn-fr').classList.toggle('active', safe === 'fr');
+      try { localStorage.setItem('civicleaf_lang', safe); } catch (e) {}
+    }
+    (function initLang() {
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = params.get('lang');
+      const saved = (() => { try { return localStorage.getItem('civicleaf_lang'); } catch (e) { return null; } })();
+      const browserLang = (navigator.language || '').toLowerCase().startsWith('fr') ? 'fr' : 'en';
+      setLang(urlLang || saved || browserLang);
+    })();
+  </script>
 </body>
 </html>

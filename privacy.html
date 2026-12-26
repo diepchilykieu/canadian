@@ -3,60 +3,140 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — CivicLeaf</title>
+  <title>Privacy Policy — CivicLeaf: Citizenship 2027</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; }
     body { background: #FAFAFC; color: #18181B; line-height: 1.65; padding: 32px 20px 64px; }
     .wrap { max-width: 760px; margin: 0 auto; background: #FFF; border: 1px solid #E4E4E7; border-radius: 18px; padding: 36px 28px; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; font-size: 14px; font-weight: 600; }
     a { color: #D80621; text-decoration: none; }
+    .lang-switch { display: inline-flex; background: #F4F4F5; border: 1px solid #E4E4E7; border-radius: 999px; padding: 2px; }
+    .lang-btn { border: none; background: transparent; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: #52525B; cursor: pointer; }
+    .lang-btn.active { background: #D80621; color: #FFF; }
     h1 { font-size: 28px; font-weight: 800; margin-bottom: 6px; }
     .meta { font-size: 13px; color: #71717A; margin-bottom: 24px; }
     h2 { font-size: 18px; font-weight: 700; margin: 24px 0 8px; }
     p, li { font-size: 15px; color: #3F3F46; margin-bottom: 10px; }
     ul { padding-left: 20px; margin-bottom: 12px; }
+    [data-lang] { display: none; }
+    html[data-active-lang="en"] [data-lang="en"] { display: block; }
+    html[data-active-lang="fr"] [data-lang="fr"] { display: block; }
+    html[data-active-lang="en"] span[data-lang="en"] { display: inline; }
+    html[data-active-lang="fr"] span[data-lang="fr"] { display: inline; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <p style="margin-bottom:16px;"><a href="index.html">← Back to CivicLeaf</a></p>
-    <h1>Privacy Policy</h1>
-    <p class="meta">Effective Date: December 24, 2026 • Applies to CivicLeaf (iOS &amp; Android)</p>
+    <div class="top-bar">
+      <a href="index.html"><span data-lang="en">← Back to CivicLeaf</span><span data-lang="fr">← Retour à CivicLeaf</span></a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" id="btn-fr" onclick="setLang('fr')">FR</button>
+      </div>
+    </div>
 
-    <p>CivicLeaf ("we", "our", or "the App") is built with a <strong>local-first privacy architecture</strong>. We collect the minimum amount of data needed to keep the App reliable and never sell your personal information or show third-party targeted ads.</p>
+    <div data-lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 24, 2026 • Applies to CivicLeaf: Citizenship 2027 (iOS &amp; Android)</p>
 
-    <h2>1. Data Stored Locally on Your Device</h2>
-    <p>By default, you can use CivicLeaf without creating an account. The following data stays strictly on your device:</p>
-    <ul>
-      <li>Selected Canadian province or territory and optional target exam date</li>
-      <li>Quiz history, mock exam scores, weak-spot review queue, and bookmarked questions</li>
-      <li>App preferences and offline study progress</li>
-    </ul>
+      <p>CivicLeaf ("we", "our", or "the App") is built with a <strong>local-first privacy architecture</strong>. We collect the minimum amount of data needed to keep the App reliable and never sell your personal information or show third-party targeted ads.</p>
 
-    <h2>2. Optional Cloud Backup (Opt-In Only)</h2>
-    <p>If you voluntarily choose to sign in (for example, via Sign in with Apple or Google Sign-In) to back up your progress across devices, we store your account identifier and study progress securely in Google Firebase (Cloud Firestore) solely to provide sync functionality.</p>
+      <h2>1. Data Stored Locally on Your Device</h2>
+      <p>By default, you can use CivicLeaf without creating an account. The following data stays strictly on your device:</p>
+      <ul>
+        <li>Selected Canadian province or territory and optional target exam date</li>
+        <li>Quiz history, mock exam scores, weak-spot review queue, and bookmarked questions</li>
+        <li>App preferences and offline study progress</li>
+      </ul>
 
-    <h2>3. Diagnostics, Updates &amp; Non-Tracking Analytics</h2>
-    <p>To keep Canadian officials accurate and fix crashes quickly, CivicLeaf may use the following Google Firebase services:</p>
-    <ul>
-      <li><strong>Firebase Remote Config</strong>: Downloads updated public Canadian federal and provincial official names (such as Prime Minister, Governor General, and Premiers).</li>
-      <li><strong>Firebase Crashlytics</strong>: Collects anonymized crash logs and device model/OS version to fix app bugs.</li>
-      <li><strong>Firebase Analytics</strong>: Collects aggregated, non-identifying product interaction metrics (such as exam completions) to improve study quality. We do <strong>not</strong> use IDFA/Advertising IDs for cross-app ad tracking.</li>
-    </ul>
+      <h2>2. Optional Cloud Backup (Opt-In Only)</h2>
+      <p>If you voluntarily choose to sign in (for example, via Sign in with Apple or Google Sign-In) to back up your progress across devices, we store your account identifier and study progress securely in Google Firebase (Cloud Firestore) solely to provide sync functionality.</p>
 
-    <h2>4. In-App Purchases</h2>
-    <p>All purchases are processed securely by Apple (App Store / StoreKit) or Google (Google Play Billing). We never see or store your credit card or payment details.</p>
+      <h2>3. Diagnostics, Updates &amp; Non-Tracking Analytics</h2>
+      <p>To keep Canadian officials accurate and fix crashes quickly, CivicLeaf may use the following Google Firebase services:</p>
+      <ul>
+        <li><strong>Firebase Remote Config</strong>: Downloads updated public Canadian federal and provincial official names (such as Prime Minister, Governor General, and Premiers).</li>
+        <li><strong>Firebase Crashlytics</strong>: Collects anonymized crash logs and device model/OS version to fix app bugs.</li>
+        <li><strong>Firebase Analytics</strong>: Collects aggregated, non-identifying product interaction metrics (such as exam completions) to improve study quality. We do <strong>not</strong> use IDFA/Advertising IDs for cross-app ad tracking.</li>
+      </ul>
 
-    <h2>5. Deleting Your Data</h2>
-    <ul>
-      <li><strong>Local Data</strong>: Tap <em>Settings → Reset Study Progress</em> inside the App, or uninstall the App.</li>
-      <li><strong>Optional Cloud Account</strong>: If you enabled cloud backup, tap <em>Settings → Delete Cloud Account &amp; Data</em> inside the App, or email <a href="mailto:support@civicleaf.app">support@civicleaf.app</a> to request permanent deletion within 7 business days.</li>
-    </ul>
+      <h2>4. In-App Purchases</h2>
+      <p>All purchases are processed securely by Apple (App Store / StoreKit) or Google (Google Play Billing). We never see or store your credit card or payment details.</p>
 
-    <h2>6. Children's Privacy</h2>
-    <p>CivicLeaf is an educational tool intended for Canadian citizenship applicants and general learners. We do not knowingly collect personal information from children under 13.</p>
+      <h2>5. Deleting Your Data</h2>
+      <ul>
+        <li><strong>Local Data</strong>: Tap <em>Settings → Reset Study Progress</em> inside the App, or uninstall the App.</li>
+        <li><strong>Optional Cloud Account</strong>: If you enabled cloud backup, tap <em>Settings → Delete Cloud Account &amp; Data</em> inside the App, or email <a href="mailto:support@civicleaf.app">support@civicleaf.app</a> to request permanent deletion within 7 business days.</li>
+      </ul>
 
-    <h2>7. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, contact us at <a href="mailto:support@civicleaf.app">support@civicleaf.app</a>.</p>
+      <h2>6. Children's Privacy</h2>
+      <p>CivicLeaf is an educational tool intended for Canadian citizenship applicants and general learners. We do not knowingly collect personal information from children under 13.</p>
+
+      <h2>7. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, contact us at <a href="mailto:support@civicleaf.app">support@civicleaf.app</a>.</p>
+    </div>
+
+    <div data-lang="fr">
+      <h1>Politique de confidentialité</h1>
+      <p class="meta">Date d'entrée en vigueur : 24 décembre 2026 • S'applique à CivicLeaf : Citoyenneté 2027 (iOS et Android)</p>
+
+      <p>CivicLeaf (« nous », « notre » ou « l'Application ») est conçu selon une architecture de <strong>confidentialité locale d'abord</strong>. Nous ne recueillons que le strict minimum nécessaire au bon fonctionnement de l'Application et nous ne vendons jamais vos renseignements personnels ni n'affichons de publicité ciblée.</p>
+
+      <h2>1. Données enregistrées localement sur votre appareil</h2>
+      <p>Par défaut, vous pouvez utiliser CivicLeaf sans créer de compte. Les renseignements suivants restent strictement sur votre appareil :</p>
+      <ul>
+        <li>La province ou le territoire canadien sélectionné et la date d'examen facultative</li>
+        <li>L'historique des quiz, les résultats aux examens simulés, les points faibles et les questions enregistrées</li>
+        <li>Vos préférences et progrès d'étude hors-ligne</li>
+      </ul>
+
+      <h2>2. Sauvegarde infonuagique facultative (sur consentement)</h2>
+      <p>Si vous choisissez volontairement de vous connecter (par exemple avec Connexion avec Apple ou Google) pour sauvegarder vos progrès sur plusieurs appareils, nous stockons votre identifiant de compte et vos progrès de façon sécurisée dans Google Firebase (Cloud Firestore) uniquement pour assurer la synchronisation.</p>
+
+      <h2>3. Diagnostics, mises à jour et analyses sans suivi publicitaire</h2>
+      <p>Pour garder les dirigeants canadiens à jour et corriger rapidement les bogues, CivicLeaf peut utiliser les services Google Firebase suivants :</p>
+      <ul>
+        <li><strong>Firebase Remote Config</strong> : Télécharge les noms publics mis à jour des dirigeants fédéraux et provinciaux canadiens (premier ministre, gouverneure générale, premiers ministres provinciaux).</li>
+        <li><strong>Firebase Crashlytics</strong> : Recueille des journaux de plantage anonymisés ainsi que le modèle d'appareil et la version du système d'exploitation pour corriger les erreurs.</li>
+        <li><strong>Firebase Analytics</strong> : Recueille des statistiques agrégées et non nominatives d'utilisation (comme le nombre d'examens terminés) afin d'améliorer l'application. Nous n'utilisons <strong>pas</strong> l'IDFA ni d'identifiant publicitaire pour le suivi inter-applications.</li>
+      </ul>
+
+      <h2>4. Achats intégrés</h2>
+      <p>Tous les achats sont traités de manière sécurisée par Apple (App Store / StoreKit) ou Google (Google Play Billing). Nous n'avons jamais accès à vos renseignements de carte de crédit ou de paiement.</p>
+
+      <h2>5. Suppression de vos données</h2>
+      <ul>
+        <li><strong>Données locales</strong> : Allez dans <em>Réglages → Réinitialiser les progrès</em> dans l'Application, ou désinstallez l'Application.</li>
+        <li><strong>Compte infonuagique facultatif</strong> : Si vous avez activé la sauvegarde infonuagique, touchez <em>Réglages → Supprimer le compte et les données</em> dans l'Application, ou écrivez à <a href="mailto:support@civicleaf.app">support@civicleaf.app</a> pour demander la suppression permanente dans un délai de 7 jours ouvrables.</li>
+      </ul>
+
+      <h2>6. Confidentialité des enfants</h2>
+      <p>CivicLeaf est un outil éducatif destiné aux candidats à la citoyenneté canadienne et au grand public. Nous ne recueillons pas sciemment de renseignements personnels auprès d'enfants de moins de 13 ans.</p>
+
+      <h2>7. Nous joindre</h2>
+      <p>Pour toute question concernant cette politique de confidentialité, écrivez-nous à <a href="mailto:support@civicleaf.app">support@civicleaf.app</a>.</p>
+    </div>
   </div>
+
+  <script>
+    function setLang(lang) {
+      const safe = lang === 'fr' ? 'fr' : 'en';
+      document.documentElement.setAttribute('data-active-lang', safe);
+      document.documentElement.lang = safe === 'fr' ? 'fr-CA' : 'en-CA';
+      document.title = safe === 'fr'
+        ? 'Politique de confidentialité — CivicLeaf : Citoyenneté 2027'
+        : 'Privacy Policy — CivicLeaf: Citizenship 2027';
+      document.getElementById('btn-en').classList.toggle('active', safe === 'en');
+      document.getElementById('btn-fr').classList.toggle('active', safe === 'fr');
+      try { localStorage.setItem('civicleaf_lang', safe); } catch (e) {}
+    }
+    (function initLang() {
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = params.get('lang');
+      const saved = (() => { try { return localStorage.getItem('civicleaf_lang'); } catch (e) { return null; } })();
+      const browserLang = (navigator.language || '').toLowerCase().startsWith('fr') ? 'fr' : 'en';
+      setLang(urlLang || saved || browserLang);
+    })();
+  </script>
 </body>
 </html>
